@@ -1,5 +1,4 @@
 <Solution>
-  <Project Path="../../TamalesDonaTere/TamalesDonaTere/TamalesDonaTere.Wpf/TamalesDonaTere.Wpf.csproj" />
   <Project Path="PedidosDonaTere.Api/PedidosDonaTere.Api.csproj" />
   <Project Path="PedidosDonaTere.Core/PedidosDonaTere.Core.csproj" />
 </Solution>
